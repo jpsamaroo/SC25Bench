@@ -1,0 +1,8 @@
+[Dagger]
+distributed-package = "DistributedNext"
+
+[MemPool]
+distributed-package = "DistributedNext"
+
+[TimespanLogging]
+distributed-package = "DistributedNext"

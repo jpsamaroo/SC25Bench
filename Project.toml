@@ -1,0 +1,8 @@
+[deps]
+Dagger = "d58978e5-989f-55fb-8d15-ea34adc7bf54"
+Distributed = "8ba89e20-285c-5b6f-9357-94700520ee1b"
+DistributedNext = "fab6aee4-877b-4bac-a744-3eca44acbb6f"
+
+[extras]
+MemPool = "f9f48841-c794-520a-933b-121f7ba6ed94"
+TimespanLogging = "a526e669-04d3-4846-9525-c66122c55f63"
